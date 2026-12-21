@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Esquadrão Prisma",
+  "short_name": "Esquadrão Prisma",
+  "description": "Jogo de batalha por turnos em pixel art.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#171735",
+  "theme_color": "#171735",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
