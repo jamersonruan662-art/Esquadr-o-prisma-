@@ -1,0 +1,17 @@
+ESQUADRÃO PRISMA — PACOTE PARA APP ANDROID
+
+Este pacote mantém o jogo original e adiciona:
+- manifesto PWA para instalação como aplicativo;
+- service worker para cache/offline dos arquivos locais;
+- ícone e nome do aplicativo.
+
+IMPORTANTE:
+Este pacote ainda não é um APK. Para gerar um APK/AAB sem computador:
+1. Envie estes arquivos para uma hospedagem HTTPS (por exemplo, GitHub Pages).
+2. Abra https://www.pwabuilder.com/ no Android e informe o endereço publicado.
+3. Siga a opção Android para gerar o pacote.
+4. Teste o aplicativo no celular antes de publicar.
+
+Observações:
+- O jogo usa uma fonte do Google Fonts; ela pode precisar de internet na primeira visita.
+- A publicação na Play Store exige conta de desenvolvedor, assinatura do pacote e cumprimento das políticas atuais da loja.
