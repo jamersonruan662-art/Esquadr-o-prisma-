@@ -4,7 +4,7 @@
   "description": "Jogo de batalha por turnos em pixel art",
   "start_url": "./",
   "scope": "./",
-  "display": "standalone",
+  ""display": "fullscreen",
   "orientation": "landscape",
   "background_color": "#171735",
   "theme_color": "#171735",
